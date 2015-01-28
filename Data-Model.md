@@ -16,6 +16,7 @@ $HOME is the location where they project exists on your workstation. From this l
 1. Edit $HOME/WEB-INF/src/scripts/db.sql
 2. Add or Replace your new table(s) here
 3. Start the servers: ant TestServer
+
 4a. Start the HSQLDB GUI: 
  * a. java -cp $HOME/WEB-INF/lib/hsqldb-2.3.2/hsqldb.jar org.hsqldb.util.DatabaseManagerSwing
  * b. Provide a Setting Name of your choice
@@ -23,6 +24,7 @@ $HOME is the location where they project exists on your workstation. From this l
  * d. Make any necessary changes to the URL (jdbc:hsqldb:hsql://127.0.0.1:6000/dummy Where dummy is the name of your test DB)
  * e. Fill in the username and password from your $HOME/WEB-INF/src/properties/app.properties
  * f. Click OK
+
 4b. Start the HSQLDB CLI
  * a. java -jar $HOME/WEB-INF/lib/hsqldb-2.3.2/sqltool.jar
  * b. Connect to the Test database (\j dummy dp4hsdb jdbc:hsqldb:hsql://127.0.0.1:60000/dummy Where \j=connect, dummy=user, dp4hsdb=password, jdbc:hsqldb:hsql://=Standard JDBC, 127.0.0.1=server ip, :60000=port number, dummy=test DB name)
