@@ -29,7 +29,7 @@ $HOME is the location where they project exists on your workstation. From this l
  * a. java -jar $HOME/WEB-INF/lib/hsqldb-2.3.2/sqltool.jar
  * b. Connect to the Test database (\j dummy dp4hsdb jdbc:hsqldb:hsql://127.0.0.1:60000/dummy Where \j=connect, dummy=user, dp4hsdb=password, jdbc:hsqldb:hsql://=Standard JDBC, 127.0.0.1=server ip, :60000=port number, dummy=test DB name)
 
-5. Create your test schema & tables for production and test ($HOME/WEB-INF/src/scripts/db.sql) 
+5ab. Create your test schema & tables for production and test ($HOME/WEB-INF/src/scripts/db.sql) 
 
 #Create the Java Bean Mapping to the DB
 1. Copy org.bshouse.wsdb.beans.Contact to another class name that represents your DB table name
